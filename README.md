@@ -1,6 +1,7 @@
 # Dynamic Form Builder
 
 A React app for building nested question forms with drag-and-drop reordering and local storage persistence.
+<img width="1906" height="954" alt="image" src="https://github.com/user-attachments/assets/1ee3b797-a9e4-4bcf-ae39-47f98d07ab62" />
 
 ## Features
 
