@@ -1,0 +1,145 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border-md);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-top: 2rem;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 20px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-2);
+  transition: all 0.12s;
+  flex-shrink: 0;
+}
+
+.closeBtn:hover {
+  background: var(--red-bg);
+  color: var(--red);
+  border-color: var(--red-border);
+}
+
+.body {
+  padding: 8px 0;
+}
+
+/* Result items */
+.item {
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.num {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--blue-bg);
+  border: 1px solid var(--blue-border);
+  border-radius: 5px;
+  padding: 2px 8px;
+}
+
+.meta {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.typeTag {
+  font-size: 11px;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 7px;
+}
+
+.answerTag {
+  font-size: 11px;
+  border-radius: 5px;
+  padding: 1px 7px;
+  font-weight: 500;
+}
+
+.answerTrue {
+  background: var(--green-bg);
+  border: 1px solid var(--green-border);
+  color: var(--green-text);
+}
+
+.answerFalse {
+  background: var(--red-bg);
+  border: 1px solid var(--red-border);
+  color: var(--red);
+}
+
+.questionText {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.empty {
+  color: var(--text-3);
+  font-style: italic;
+}
+
+/* Nested children */
+.children {
+  margin-top: 10px;
+  padding-left: 16px;
+  border-left: 2px solid var(--blue-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.children .item {
+  padding: 8px 12px;
+  border-bottom: none;
+  border-radius: var(--radius);
+}
+
+.children .item:hover {
+  background: var(--surface-2);
+}
